@@ -1,5 +1,7 @@
 Welcome to the learn-a-language wiki!
 
+# Setup
+
 
 # Foundations
 
@@ -8,6 +10,8 @@ Welcome to the learn-a-language wiki!
 #### Numbers
 #### Currency
 #### DateTime
+#### Booleans
+#### Pointers
 
 ## Lists
 #### Arrays
@@ -21,15 +25,21 @@ Welcome to the learn-a-language wiki!
 #### Relations operations
 #### Bitwise operations
 
+## Regular Expressions
+
 ## Control Structures
 #### if, else
 #### loops
 #### case
 
-## OOPS
+## Object oriented concepts
 #### Classes
+#### Stucts
 #### Inheritance
-#### Interfaces/Traits
+#### Class methods/ Singleton
+#### Interfaces/Traits/Mixins
+#### Modules/Namespaces
+#### Callbacks/Blocks
 
 
 ## Functional concepts
@@ -43,8 +53,37 @@ Welcome to the learn-a-language wiki!
  - lazy
 
 ## Files and IO
+#### Read/Write/Append/Delete
+#### Directory manipulation
+#### Read/Parse/Write XML files
+#### Read/Parse/Write YAML files
+#### Read/Parse/Write JSON files
+#### Generate PDF files
+#### Parallelize file processing
+
+
+
+References:
+* Clojure Cookbook
+* The Well-Grounded Rubyist
+* 
       
 
+# Data Structures
 
-## Interesting exercises
+# MetaProgramming
+
+# Networking
+
+# Databases
+
+# DSLs
+
+# Macros
+
+# Threading
+
+# Packaging
+
+# Interesting problems
 http://norvig.com/sudoku.html
