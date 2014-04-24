@@ -12,25 +12,27 @@ Welcome to the learn-a-language wiki!
 #### DateTime
 #### Booleans
 #### Pointers
+#### Regular Expressions
 
-## Lists
-#### Arrays
-#### Vector
-#### Set
-#### Map
-#### Tuples
 
 ## Operators
 #### Arithmetic operations
 #### Relations operations
 #### Bitwise operations
 
-## Regular Expressions
 
 ## Control Structures
 #### if, else
 #### loops
 #### case
+
+## Collections
+#### Arrays
+#### Lists
+#### Vector
+#### Set
+#### Map
+#### Tuples
 
 ## Object oriented concepts
 #### Classes
@@ -41,37 +43,42 @@ Welcome to the learn-a-language wiki!
 #### Modules/Namespaces
 #### Callbacks/Blocks
 
+## Types
+#### Generic types
+#### Duck typing
+#### Covariance and Contra-variance
+#### Bounds
+#### Multiple bounds
+
 
 ## Functional concepts
 #### High-order functions
-#### Collections
- - Sequences
- - Lists
- - map, reduce, zip
- - iterators
- - streams
- - lazy
+ - Curried functions
+ - Compositions
+ - Lambdas
+ - map, filter, reduce, zip, flatten, partition, groupby, unique, sort
+ - Iterators
+ - Streams/Lazy
+ - Closures
+#### Recursion
+#### Tail Recursion
 
-## Files and IO
+
+## Files
 #### Read/Write/Append/Delete
 #### Directory manipulation
 #### Read/Parse/Write XML files
 #### Read/Parse/Write YAML files
 #### Read/Parse/Write JSON files
 #### Generate PDF files
+#### Read/Write zip archives
+#### Read/Write binary data
 #### Parallelize file processing
-
-
-
-References:
-* Clojure Cookbook
-* The Well-Grounded Rubyist
-* 
-      
+     
 
 # Data Structures
 
-# MetaProgramming
+# Reflection/MetaProgramming
 
 # Networking
 
@@ -82,6 +89,17 @@ References:
 # Macros
 
 # Threading
+#### Start/Stop/Abort a thread
+#### Running code on different thread
+#### Synchronization (locks)
+#### Fork/Join
+
+
+# Concurrency
+#### Actors
+#### Software Transactional Memory
+#### Atoms
+#### Refs
 
 # Packaging
 
