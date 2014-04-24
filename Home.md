@@ -10,15 +10,39 @@ Welcome to the learn-a-language wiki!
 #### DateTime
 
 ## Lists
-
 #### Arrays
 #### Vector
 #### Set
 #### Map
 #### Tuples
 
+## Operators
+#### Arithmetic operations
+#### Relations operations
+#### Bitwise operations
 
 ## Control Structures
+#### if, else
+#### loops
+#### case
+
+## OOPS
+#### Classes
+#### Inheritance
+#### Interfaces/Traits
+
+
+## Functional concepts
+#### High-order functions
+#### Collections
+ - Sequences
+ - Lists
+ - map, reduce, zip
+ - iterators
+ - streams
+ - lazy
+
+## Files and IO
       
 
 
