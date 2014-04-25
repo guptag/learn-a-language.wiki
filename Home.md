@@ -1,4 +1,6 @@
-Welcome to the learn-a-language wiki!
+Welcome to the learn-a-language wiki! 
+
+(WIP)
 
 * [Setup](https://github.com/guptag/learn-a-language/wiki/Setup)
 * [Foundations](https://github.com/guptag/learn-a-language/wiki/Foundations)
