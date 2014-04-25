@@ -27,6 +27,8 @@
 ###### Map
 ###### Tuples
 
+#### Namespaces
+
 #### Files
 ###### Read/Write/Append/Delete
 ###### Directory manipulation
