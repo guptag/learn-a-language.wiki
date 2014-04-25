@@ -1,9 +1,8 @@
 Welcome to the learn-a-language wiki!
 
-# Setup
+### [Setup](https://github.com/guptag/learn-a-language/wiki/Setup)
 
-
-# Foundations
+### [Foundations](https://github.com/guptag/learn-a-language/wiki/Foundations)
 
 ## Fundamental data types
 #### Strings
