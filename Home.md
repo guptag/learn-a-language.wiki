@@ -18,3 +18,4 @@ Welcome to the learn-a-language wiki!
 * [Packaging](https://github.com/guptag/learn-a-language/wiki/Packaging)
 * [Interesting problems](https://github.com/guptag/learn-a-language/wiki/Interesting-Problems)
 * [Interview problems](https://github.com/guptag/learn-a-language/wiki/Interview-Problems)
+* [Projects](https://github.com/guptag/learn-a-language/wiki/Projects)
