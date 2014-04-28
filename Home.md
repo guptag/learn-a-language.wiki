@@ -19,3 +19,9 @@ Welcome to the learn-a-language wiki!
 * [Interesting problems](https://github.com/guptag/learn-a-language/wiki/Interesting-Problems)
 * [Interview problems](https://github.com/guptag/learn-a-language/wiki/Interview-Problems)
 * [Projects](https://github.com/guptag/learn-a-language/wiki/Projects)
+
+
+### Similar Sites
+[Rosettacode](http://rosettacode.org/wiki/Help:Similar_Sites)
+(http://www.coderslexicon.com/downloads/the-programmers-idea-book/)
+[https://github.com/karan/Projects](https://github.com/karan/Projects)
