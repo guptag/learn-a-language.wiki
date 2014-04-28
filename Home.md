@@ -22,6 +22,6 @@ Welcome to the learn-a-language wiki!
 
 
 ### Similar Sites
-[Rosettacode](http://rosettacode.org/wiki/Help:Similar_Sites)
-(http://www.coderslexicon.com/downloads/the-programmers-idea-book/)
-[https://github.com/karan/Projects](https://github.com/karan/Projects)
+ - [Rosettacode](http://rosettacode.org/wiki/Help:Similar_Sites)
+ - [http://www.coderslexicon.com/downloads/the-programmers-idea-book/](http://www.coderslexicon.com/downloads/the-programmers-idea-book/)
+ - [https://github.com/karan/Projects](https://github.com/karan/Projects)
