@@ -21,7 +21,6 @@ Welcome to the learn-a-language wiki!
 * [Projects](https://github.com/guptag/learn-a-language/wiki/Projects)
 
 
-### Similar Sites
- - [Rosettacode](http://rosettacode.org/wiki/Help:Similar_Sites)
- - [http://www.coderslexicon.com/downloads/the-programmers-idea-book/](http://www.coderslexicon.com/downloads/the-programmers-idea-book/)
- - [https://github.com/karan/Projects](https://github.com/karan/Projects)
+### Good reference sites
+ - http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=3
+ - https://github.com/karan/Projects
