@@ -24,4 +24,4 @@ Welcome to the learn-a-language wiki!
 ### Good reference sites
  - http://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=3
  - https://www.hackerrank.com/categories/algorithms/warmup
- - https://github.com/karan/Projects
+ - https://projecteuler.net/
