@@ -7,7 +7,7 @@ Welcome to the learn-a-language wiki!
 * [Object oriented concepts](https://github.com/guptag/learn-a-language/wiki/Object-Oriented-Concepts)
 * [Types](https://github.com/guptag/learn-a-language/wiki/Types)
 * [Functional concepts](https://github.com/guptag/learn-a-language/wiki/Functional-Programming-Concepts)
-* [Data Structures](https://github.com/guptag/learn-a-language/wiki/Data-Structures)
+* [Data Structures/Algorithms](https://github.com/guptag/learn-a-language/wiki/Data-Structures)
 * [Reflection/MetaProgramming](https://github.com/guptag/learn-a-language/wiki/Meta-Programming)
 * [Networking](https://github.com/guptag/learn-a-language/wiki/Networking)
 * [Databases](https://github.com/guptag/learn-a-language/wiki/Databases)
