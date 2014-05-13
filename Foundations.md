@@ -10,25 +10,19 @@
 
 ### Operators
  - Arithmetic operations
- - Relations operations
+ - Relational operations
  - Bitwise operations
 
 ### Control Structures
- - if, else
- - loops
- - case
+ - if, else, loops, case
 
 ### Collections
- - Arrays
- - Lists
- - Vector
- - Set
- - Map
- - Tuples
+ - Arrays, Lists, Vector, Sets, Tuples
+   - Tic-Tac-Toe
+ - Hashtables
 
 ### Namespaces
- - defining packages
- - import/use packages
+ - defining and importing packages
 
 ### Files
  - Read/Write/Append/Delete
