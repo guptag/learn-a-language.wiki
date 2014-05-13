@@ -1,15 +1,12 @@
 ### Fundamental data types
-
- - Concepts
-     - Strings
-     - Numbers
-     - Currency
-     - DateTime
-     - Booleans
-     - Pointers
-
- - Problems
+   - Strings
      - todo
+   - Numbers
+     - todo
+   - Currency
+   - DateTime
+   - Booleans
+   - Pointers
 
 ### Operators
  - Arithmetic operations
