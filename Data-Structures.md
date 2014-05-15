@@ -1,1 +1,1 @@
-todo
+http://en.wikipedia.org/wiki/R-tree
