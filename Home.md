@@ -1,7 +1,5 @@
 Welcome to the learn-a-language wiki! 
 
-(WIP)
-
 * [Setup](https://github.com/guptag/learn-a-language/wiki/Setup)
 * [Foundations](https://github.com/guptag/learn-a-language/wiki/Foundations)
 * [Object oriented concepts](https://github.com/guptag/learn-a-language/wiki/Object-Oriented-Concepts)
