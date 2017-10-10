@@ -3,3 +3,9 @@ https://github.com/guptag/learn-a-language/wiki/Elements-of-Programming-Intervie
 https://github.com/guptag/learn-a-language/wiki/Elements-of-Programming-Interviews-(part-2)
 
 https://github.com/guptag/learn-a-language/wiki/Elements-of-Programming-Interviews-(part-3)
+
+https://github.com/guptag/learn-a-language/wiki/Elements-of-Programming-Interviews-(part-4)
+
+https://github.com/guptag/learn-a-language/wiki/Elements-of-Programming-Interviews-(part-5)
+
+https://github.com/guptag/learn-a-language/wiki/Elements-of-Programming-Interviews-(part-6)
