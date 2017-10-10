@@ -22,6 +22,23 @@ Write a program that takes the root of the binary tree as input and checks wheth
 Solution: [Typescript] [go]
 
 
+### 10.2 Test if a binary tree is symmetric
+A binary tree is symmetric if you can draw a vertical line through the root and then the left subtree is the mirror image of the right subtree. Write a program that checks whether a binary tree is symmetric.
+
+```
+             A(314)
+          /          \
+        B(6)         E(6)
+        \            /
+         C(2)       F(2)
+          \         /
+           D(3)    G(3)
+      
+```
+
+
+
+
 # Heaps
 
 # Searching
