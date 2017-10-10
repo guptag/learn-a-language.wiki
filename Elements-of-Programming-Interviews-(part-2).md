@@ -35,9 +35,23 @@ A binary tree is symmetric if you can draw a vertical line through the root and 
            D(3)    G(3)
       
 ```
+Solution: [Typescript] [go]
 
+# 10.3 Compute the lowest common ancestor in a binary tree
+Any two nodes in a binary tree have a common ancestor, namely the root. The lowest common ancestor(LCA) of any tow nodes in a binary tree is the node furthest from the root that is an ancestor of both nodes. LCA of M and N is K.
 
-
+```
+                 A 
+            /         \
+          B            K  
+        /   \         / \ 
+       C      H      L   O
+      / \    / \    / \
+     D   G  I   J   M  N
+    / \
+   E   F 
+```
+Solution: [Typescript] [go]
 
 # Heaps
 
