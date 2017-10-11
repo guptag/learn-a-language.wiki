@@ -95,6 +95,53 @@ You are given a binary tree where each node is labeled with the integer. The pat
 Solution: [typescript] [go]
 
 
+### 10.7 Compute the Kth node in an InOrder Traversal
+
+Solution: [typescript] [go]
+
+### 10.8 Implement an InOrder Traversal with O(1) Space
+Write a non-recursive program for computing the inorder traversal sequence for a binary tree. Assume nodes have parent fields.
+
+Solution: [typescript] [go]
+
+### 10.9 Compute the Successor
+The successor of a node in a binary tree is the node that appears immediately after the given node in an in-order traversal. For example, in the below tree, the successor of G is A, and the success of A is J.
+Design an algorithm that computes the successor of node in a binary tree. Assume that each node stores it parent.
+
+```
+                                                      A(314)
+                                               /                \
+                                         B(6)                     I(1)
+                                      /       \                /       \
+                                    C(271)   F(561)          J(2)      O(271)
+                                   /   \          \            \          \
+                                 D(28)  E(0)      G(3)        K(1)       P(28)
+                                                  /           /   \
+                                                H(17)      L(401) N(257)
+                                                             \
+                                                            M(641)
+```
+Solution: [typescript] [go]
+
+### 10.10 Reconstruct a binary tree from traversal data
+Many different binary trees yield the same sequence of keys in an in-order, preorder or postorder traversal. However, given the inorder traversal and one of any two other traversal orders of a binary tree, there exists a unique binary tree that yields those orders, assuming each node holds a distinct key. For example, the unique binary tree whose in-order traversal sequence is <F,B,A,E,H,C,D,I,G> and whose preorder traversal sequence is <H,B,F,E,A,C,D,G,I> is given in the below diagram.
+```
+                                                 H
+                                          /            \
+                                         B              C
+                                      /    \           /  \
+                                     F      E              D 
+                                   /  \    /  \           / \
+                                          A                  G
+                                        /  \                /  \
+                                                           I
+                                                          / \
+```
+Solution: [typescript] [go]
+
+
+***
 # Heaps
 
+***
 # Searching
