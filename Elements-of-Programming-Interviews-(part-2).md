@@ -19,7 +19,7 @@ Write a program that takes the root of the binary tree as input and checks wheth
    E   F 
 ```
 
-Solution: [Typescript] [go]
+Solution: [typescript] [go]
 
 
 ### 10.2 Test if a binary tree is symmetric
@@ -35,7 +35,7 @@ A binary tree is symmetric if you can draw a vertical line through the root and 
            D(3)    G(3)
       
 ```
-Solution: [Typescript] [go]
+Solution: [typescript] [go]
 
 ### 10.3 Compute the lowest common ancestor in a binary tree
 Any two nodes in a binary tree have a common ancestor, namely the root. The lowest common ancestor(LCA) of any tow nodes in a binary tree is the node furthest from the root that is an ancestor of both nodes. LCA of M and N is K.
@@ -51,10 +51,12 @@ Any two nodes in a binary tree have a common ancestor, namely the root. The lowe
     / \
    E   F 
 ```
-Solution: [Typescript] [go]
+Solution: [typescript] [go]
 
 ### 10.4 Compute the Lowest Common ancestor when nodes have parent pointers
 Given two nodes in a binary tree, design an algorithm that computes their LCA. Assume that each node has a parent pointer.
+
+Solution: [typescript] [go]
 
 ### 10.5 Sum the Root-To-Leaf paths in a binary tree
 Consider a binary tree in which each node contains a binary digit. A root-to-leaf path can be associated with a binary number - the Most Significant Bit is at the root. As an example, below binary tree represents the numbers (1000) base 2, (1001) base 2, (10110) base 2, (110011) base 2, (11000) base 2 and (1100) base 2
@@ -72,6 +74,26 @@ Consider a binary tree in which each node contains a binary digit. A root-to-lea
                                                              \
                                                              M(1)
 ``` 
+Solution: [typescript] [go]
+
+### 10.6 Find a root to leaf path with the specified sum
+You are given a binary tree where each node is labeled with the integer. The path weight of a node in such a tree is the sum of the integers on the unique path from the root to that node. In the below tree, the path weight of E is 591. Write a program which takes as input an integer and a binary tree with integer node weights, and checks if there exists a leaf whose path weight equals the given integer.
+
+```
+                                                      A(314)
+                                               /                \
+                                         B(6)                     I(1)
+                                      /       \                /       \
+                                    C(271)   F(561)          J(2)      O(271)
+                                   /   \          \            \          \
+                                 D(28)  E(0)      G(3)        K(1)       P(28)
+                                                  /           /   \
+                                                H(17)      L(401) N(257)
+                                                             \
+                                                            M(641)
+```
+Solution: [typescript] [go]
+
 
 # Heaps
 
