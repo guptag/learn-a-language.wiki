@@ -53,7 +53,25 @@ Any two nodes in a binary tree have a common ancestor, namely the root. The lowe
 ```
 Solution: [Typescript] [go]
 
+### 10.4 Compute the Lowest Common ancestor when nodes have parent pointers
+Given two nodes in a binary tree, design an algorithm that computes their LCA. Assume that each node has a parent pointer.
 
+### 10.5 Sum the Root-To-Leaf paths in a binary tree
+Consider a binary tree in which each node contains a binary digit. A root-to-leaf path can be associated with a binary number - the Most Significant Bit is at the root. As an example, below binary tree represents the numbers (1000) base 2, (1001) base 2, (10110) base 2, (110011) base 2, (11000) base 2 and (1100) base 2
+
+```
+                                                      A (0)
+                                               /                \
+                                         B(0)                     I(1)
+                                      /       \                /       \
+                                     C(0)      F(1)          J(0)       O(0)
+                                   /   \          \            \          \
+                                  D(0)  E(1)       G(1)        K(0)       P(0)
+                                                  /           /   \
+                                                 H(0)       L(1)  N(0)
+                                                             \
+                                                             M(1)
+``` 
 
 # Heaps
 
