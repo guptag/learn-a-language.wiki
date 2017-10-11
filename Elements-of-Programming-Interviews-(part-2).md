@@ -139,6 +139,75 @@ Many different binary trees yield the same sequence of keys in an in-order, preo
 ```
 Solution: [typescript] [go]
 
+### 10.11 Reconstruct a binary tree from a pre-order traversal with markers
+The pre-order traversal computation is modified to mark where a left or right child is empty. For example, the binary tree below yields the following preorder traversal sequence:
+<H, B, F, null, null, E, A, null, null, null, C, null, D, null, G, I, null, null, null>
+
+Design an algorithm for reconstructing a binary tree from a pre-order traversal visit sequence that uses null to mark empty children.
+
+```
+                                                 H
+                                          /            \
+                                         B              C
+                                      /    \           /  \
+                                     F      E              D 
+                                   /  \    /  \           / \
+                                          A                  G
+                                        /  \                /  \
+                                                           I
+                                                          / \
+```
+Solution: [typescript] [go]
+
+### 10.12 Form a Linked List from the  leaves of a binary tree
+
+Give the below binary tree, compute a linked list from the leaves of the binary tree. The leaves should appear in left-to-right order, the function should return <D,E,H,M,N,P>
+
+```
+                                                      A (0)
+                                               /                \
+                                         B(0)                     I(1)
+                                      /       \                /       \
+                                     C(0)      F(1)          J(0)       O(0)
+                                   /   \          \            \          \
+                                  D(0)  E(1)       G(1)        K(0)       P(0)
+                                                  /           /   \
+                                                 H(0)       L(1)  N(0)
+                                                             \
+                                                             M(1)
+``` 
+
+### 10.13 Compute the exterior of a binary tree
+
+The exterior of a binary tree is the following sequence of nodes: the nodes from the root to the leftmost leaf, followed by the leaves in left-to-right order, followed by the nodes from the rightmost leaf to the root. For example, the exterior of the below tree is <A, B, C, D, E, H, M, N, P, O, I>
+
+```
+                                                      A (0)
+                                               /                \
+                                         B(0)                     I(1)
+                                      /       \                /       \
+                                     C(0)      F(1)          J(0)       O(0)
+                                   /   \          \            \          \
+                                  D(0)  E(1)       G(1)        K(0)       P(0)
+                                                  /           /   \
+                                                 H(0)       L(1)  N(0)
+                                                             \
+                                                             M(1)
+``` 
+
+
+### 10.14 Compute the right sibling tree
+Assume that a binary tree node has a next field that holds a binary tree node (distinct from the left and right children). This field will be used to compute a map from nodes to their right siblings. The input is assumed to perfect binary tree. Write a program that takes a perfect binary tree, and sets each node's next field to the node on its right, if one exists.
+
+```
+                 A
+            /        \
+           B ----------I
+         /   \       /  \
+        C---- F-----J----M
+       / \   / \   / \  / \
+      D---E-G---H--K--L-N--O    
+```
 
 ***
 # Heaps
