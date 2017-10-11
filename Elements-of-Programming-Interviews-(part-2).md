@@ -209,6 +209,16 @@ Assume that a binary tree node has a next field that holds a binary tree node (d
       D---E-G---H--K--L-N--O    
 ```
 
+### 10.15 Implement locking in a binary tree
+A node's state cannot be set to lock if any of the descendants or ancestors are in lock. Changing the node's state to lock does not change the state of any other nodes. For e.g. all leaves may simultaneously be in state lock. (If this is the case, no nonleaf nodes can be in state lock.)
+
+Write the following methods for a binary tree node class:
+ * A function to test if the node is locked.
+ * A function to lock the node. If this node cannot be locked, return false, otherwise lock it and return true.
+ * A function to unlock the node.
+
+Assume that each node has a parent field.
+
 ***
 # Heaps
 
