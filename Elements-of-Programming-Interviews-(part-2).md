@@ -221,6 +221,21 @@ Assume that each node has a parent field.
 
 ***
 # Heaps
+### 11.0 Implement max-heap
+
+### 11.1 Merge sorted files
+
+### 11.2 Sort an Increasing-Decreasing Array
+
+### 11.3 Sort an almost sorted Array
+
+### 11.4 Compute the K-closest stars
+
+### 11.5 Compute the median of online data
+
+### 11.6 Compute the K-largest elements in a max-heap
+
+### 11.7 Implement a stack API using heap
 
 ***
 # Searching
