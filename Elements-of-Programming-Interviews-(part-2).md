@@ -239,3 +239,14 @@ Assume that each node has a parent field.
 
 ***
 # Searching
+
+### 12.1 Search a sorted array for first occurrence of k
+### 12.2 Search for a sorted array for the first element greater than k.
+### 12.3 Search a sorted array for entry equal to its index.
+### 12.4 Search a cyclically sorted array.
+### 12.5 Compute the integer square root.
+### 12.6 Compute the real square root.
+### 12.7 Search in a 2D sorted array.
+### 12.8 Find the mix and max simultaneously.
+### 12.9 Find the kth Largest element.
+### 12.10 Find the duplicate and missing element.
