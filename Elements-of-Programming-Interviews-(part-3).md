@@ -18,6 +18,18 @@
 ***
 # Sorting
 
+### 14.1 Compute the intersection of two sorted arrays.
+### 14.2 Implement merge-sort in place.
+### 14.3 Count the frequencies of characters in a sentence.
+### 14.4 Find unique elements
+### 14.5 Render a calendar.
+### 14.6 Sets of disjoint intervals
+### 14.7 Compute the union of intervals.
+### 14.8 Partitioning and sorting an array with many repeated entries.
+### 14.9 Team Photo day - 1
+### 14.10 Implement a fast sorting algorithm for lists.
+### 14.11 Compute a salary threshold.
+
 
 ***
 # Binary Search Trees
