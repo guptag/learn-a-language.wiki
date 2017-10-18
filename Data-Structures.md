@@ -4,6 +4,8 @@ https://github.com/guptag/learn-a-language/wiki/The-Algorithm-Design-Manual-(par
 
 https://github.com/guptag/learn-a-language/wiki/The-Algorithm-Design-Manual-(part-3)
 
+https://github.com/guptag/learn-a-language/wiki/The-Algorithm-Design-Manual-(part-4)
+
 ***
 
 
