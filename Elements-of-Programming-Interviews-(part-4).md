@@ -44,3 +44,14 @@
 
 ***
 # Parallel Computing
+### 20.1 Implement caching for a multi-threaded dictionary
+### 20.2 Analyze two unsynchronized interleaved threads
+### 20.3 Implement Synchronization for two interleaving threads
+### 20.4 Implement a thread pool
+### 20.5 Implement Asynchronous callbacks
+### 20.6 Implement a timer class
+### 20.7 The Readers-Writers Problem
+### 20.8 The Readers-Writers problem with write preference
+### 20.9 Test the Collatz conjecture in parallel
+### 20.10 Design Tera-sort and Peta-Sort
+### 20.11 Implement Distributed Throttling
