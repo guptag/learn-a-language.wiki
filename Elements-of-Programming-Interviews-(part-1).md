@@ -1,5 +1,5 @@
 # Primitive Types
-### 5.1 Compute Parity [[Typescript](http://www.google.com)] [go]
+### 5.1 Compute Parity
 ### 5.2 Swap Bits
 ### 5.3 Reverse Bits
 ### 5.4 Find the closest integer with the same weight.
