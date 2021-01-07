@@ -6,6 +6,7 @@
 * [Building an Interpreter from scratch](https://dmitrysoshnikov.teachable.com/courses/enrolled/795712)
 * [Parsing Algorithms](https://dmitrysoshnikov.teachable.com/courses/enrolled/1176602)
 * [Safety in Systems Programming](https://reberhardt.com/cs110l/spring-2020/)
+* [CS 6120: Advanced Compilers: The Self-Guided Online Course](https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/)
 ## References
 
 
