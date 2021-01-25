@@ -2,7 +2,7 @@
 ## Projects/HandsOn/Tutorials
 
 * [Full stack deep learning](https://course.fullstackdeeplearning.com/course-content/infrastructure-and-tooling)
-* [Machine Learning Systems Design](https://stanford-cs329s.github.io/index.html#faq)
+* [Machine Learning Systems Design](https://stanford-cs329s.github.io/syllabus.html)
 * [Garbage Collection Algorithms](https://dmitrysoshnikov.teachable.com/courses/enrolled/607252)
 * [Automata: building a RegExp machine](https://dmitrysoshnikov.teachable.com/courses/enrolled/793356)
 * [Building an Interpreter from scratch](https://dmitrysoshnikov.teachable.com/courses/enrolled/795712)
