@@ -17,8 +17,8 @@
 
 ### 2021
 * [PayPal Notebooks: ML & Data Science experience](https://www.youtube.com/watch?v=kfMPUHNMZjQ)
-* [Building distributed pipelines with Jupyter Notebooks] (https://www.youtube.com/watch?v=Y21brBw0LxU)
-* [Kernel Life Cycle Management] (https://www.youtube.com/watch?v=SzvTh2zJbJo)
+* [Building distributed pipelines with Jupyter Notebooks](https://www.youtube.com/watch?v=Y21brBw0LxU)
+* [Kernel Life Cycle Management](https://www.youtube.com/watch?v=SzvTh2zJbJo)
 * [ML Ops Tools](https://huyenchip.com/2020/12/30/mlops-v2.html)
 * [https://jagill.github.io/computer-memory/](https://jagill.github.io/computer-memory/)
 * [CPU Memory - Very Detailed](https://people.freebsd.org/~lstewart/articles/cpumemory.pdf )
