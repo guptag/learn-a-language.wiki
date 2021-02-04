@@ -3,7 +3,7 @@
 
 * [Full stack deep learning](https://course.fullstackdeeplearning.com/course-content/infrastructure-and-tooling)
 * [Stanford's Machine Learning Systems Design class](https://stanford-cs329s.github.io/syllabus.html)
-  * Understanding machine learning production ([Notes](https://docs.google.com/document/d/1VuofeF5okBATz1F7HRQmOgi5Jc4bmUiHMYjRqwF-29s/edit), [Slides](https://docs.google.com/presentation/d/1XKBXoLW3ED3FcvDRK3jfQeIlLCK2QTnsoZeopR6ziRQ/edit#slide=id.p))
+* Understanding machine learning production ([Notes](https://docs.google.com/document/d/1VuofeF5okBATz1F7HRQmOgi5Jc4bmUiHMYjRqwF-29s/edit), [Slides](https://docs.google.com/presentation/d/1XKBXoLW3ED3FcvDRK3jfQeIlLCK2QTnsoZeopR6ziRQ/edit#slide=id.p))
   * Intro to machine learning systems design ( [Notes](https://docs.google.com/document/d/15vCMf7SbDuxST9Q-rWtx8o7qHJQN2pE5urCDFTYI1zs/edit), [Slides](https://docs.google.com/presentation/d/1WNN6GS-BM62BUfyJD3lbgCYE25eT0Ugo2SbSsSevDL4/edit#slide=id.p))
   * Data Management ([Slides](https://docs.google.com/presentation/d/18oX1JpMJrUBjcrhenxijpyYB3ppZ9rSN9Qrimgp-qBM/edit))
 * [Garbage Collection Algorithms](https://dmitrysoshnikov.teachable.com/courses/enrolled/607252)
@@ -16,9 +16,9 @@
 ## References
 
 ### 2021
-* [Junhua zhao - PayPal Notebooks: ML & Data Science experience](https://www.youtube.com/watch?v=kfMPUHNMZjQ)
-* Weijun Qian- Building distributed pipelines with Jupyter Notebooks (https://www.youtube.com/watch?v=Y21brBw0LxU)
-* Praveen Kanamarlapud - Kernel Life Cycle Management (https://www.youtube.com/watch?v=SzvTh2zJbJo)
+* [PayPal Notebooks: ML & Data Science experience](https://www.youtube.com/watch?v=kfMPUHNMZjQ)
+* [Building distributed pipelines with Jupyter Notebooks] (https://www.youtube.com/watch?v=Y21brBw0LxU)
+* [Kernel Life Cycle Management] (https://www.youtube.com/watch?v=SzvTh2zJbJo)
 * [ML Ops Tools](https://huyenchip.com/2020/12/30/mlops-v2.html)
 * [https://jagill.github.io/computer-memory/](https://jagill.github.io/computer-memory/)
 * [CPU Memory - Very Detailed](https://people.freebsd.org/~lstewart/articles/cpumemory.pdf )
