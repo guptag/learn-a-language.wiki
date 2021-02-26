@@ -6,6 +6,7 @@
 * Understanding machine learning production ([Notes](https://docs.google.com/document/d/1VuofeF5okBATz1F7HRQmOgi5Jc4bmUiHMYjRqwF-29s/edit), [Slides](https://docs.google.com/presentation/d/1XKBXoLW3ED3FcvDRK3jfQeIlLCK2QTnsoZeopR6ziRQ/edit#slide=id.p))
   * Intro to machine learning systems design ( [Notes](https://docs.google.com/document/d/15vCMf7SbDuxST9Q-rWtx8o7qHJQN2pE5urCDFTYI1zs/edit), [Slides](https://docs.google.com/presentation/d/1WNN6GS-BM62BUfyJD3lbgCYE25eT0Ugo2SbSsSevDL4/edit#slide=id.p))
   * Data Management ([Slides](https://docs.google.com/presentation/d/18oX1JpMJrUBjcrhenxijpyYB3ppZ9rSN9Qrimgp-qBM/edit))
+  * Data Engineering ([Doc](https://docs.google.com/document/d/1b9iuZiDEGVLHyMmnf6w2y1aN6yWQhAyqk3GHlpI9q6M/edit)]
 * [Garbage Collection Algorithms](https://dmitrysoshnikov.teachable.com/courses/enrolled/607252)
 * [Automata: building a RegExp machine](https://dmitrysoshnikov.teachable.com/courses/enrolled/793356)
 * [Building an Interpreter from scratch](https://dmitrysoshnikov.teachable.com/courses/enrolled/795712)
