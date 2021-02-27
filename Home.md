@@ -18,6 +18,7 @@
 ## Architecture
 * [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
 * [Facebook's TAO](https://engineering.fb.com/2013/06/25/core-data/tao-the-power-of-the-graph/)
+* [A/B testing - Control/Test Groups](https://engineering.fb.com/2021/02/09/developer-tools/minesweeper/)
 
 ## References
 
