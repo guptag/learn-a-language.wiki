@@ -15,6 +15,10 @@
 * [CS 6120: Advanced Compilers: The Self-Guided Online Course](https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/)
 * [Intro to Database systems](https://www.youtube.com/playlist?list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi)
 
+## Architecture
+* [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
+* [Facebook's TAO](https://engineering.fb.com/2013/06/25/core-data/tao-the-power-of-the-graph/)
+
 ## References
 
 ### 2021
