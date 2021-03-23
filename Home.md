@@ -35,7 +35,7 @@
 * [ML Ops Tools](https://huyenchip.com/2020/12/30/mlops-v2.html)
 * [https://jagill.github.io/computer-memory/](https://jagill.github.io/computer-memory/)
 * [CPU Memory - Very Detailed](https://people.freebsd.org/~lstewart/articles/cpumemory.pdf )
-* [ML Feature Store](https://docs.tecton.ai/overviews/feature_store.html)
+* [ML Feature Store](https://docs.tecton.ai/overviews/feature_store.html) - Great Docs
 * [ML Use Case: Using Machine Learning to Predict Value of Homes On Airbnb](https://medium.com/airbnb-engineering/using-machine-learning-to-predict-value-of-homes-on-airbnb-9272d3d4739d)
 * [ML Use Case: Using Machine Learning to Improve Streaming Quality at Netflix](https://netflixtechblog.com/using-machine-learning-to-improve-streaming-quality-at-netflix-9651263ef09f?gi=67c6c1372bc8)
 * [ML Use Case: 150 Successful Machine Learning Models: 6 Lessons Learned at Booking.com](https://blog.acolyer.org/2019/10/07/150-successful-machine-learning-models/)
