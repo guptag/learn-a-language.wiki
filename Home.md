@@ -23,6 +23,7 @@
 ## Concepts
 * [Intro to Web Hooks](https://workos.com/blog/building-webhooks-into-your-application-guidelines-and-best-practices?src=hn)
 * [Cursor based Navigation](https://dev.to/mandiwise/graphql-pagination-primer-offset-vs-cursor-vs-relay-style-pagination-1a60)
+* [Covariance and Contravariance](https://www.stephanboyer.com/post/132/what-are-covariance-and-contravariance)
 
 ## Interviews
  * https://github.com/h5bp/Front-end-Developer-Interview-Questions
