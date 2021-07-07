@@ -25,6 +25,9 @@
 * [Cursor based Navigation](https://dev.to/mandiwise/graphql-pagination-primer-offset-vs-cursor-vs-relay-style-pagination-1a60)
 * [Covariance and Contravariance](https://www.stephanboyer.com/post/132/what-are-covariance-and-contravariance)
 
+## Frontend
+* [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
+
 ## Interviews
  * https://github.com/h5bp/Front-end-Developer-Interview-Questions
 
