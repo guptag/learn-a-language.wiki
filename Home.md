@@ -20,6 +20,7 @@
 * [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
 * [Facebook's TAO](https://engineering.fb.com/2013/06/25/core-data/tao-the-power-of-the-graph/) ([Paper](https://www.usenix.org/conference/atc13/technical-sessions/presentation/bronson))
 * [A/B testing - Control/Test Groups](https://engineering.fb.com/2021/02/09/developer-tools/minesweeper/)
+* [How Figma's multiplayer technology works](https://www.figma.com/blog/how-figmas-multiplayer-technology-works/)
 
 ## Concepts
 * [Intro to Web Hooks](https://workos.com/blog/building-webhooks-into-your-application-guidelines-and-best-practices?src=hn)
