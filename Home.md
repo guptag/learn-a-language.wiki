@@ -23,6 +23,7 @@
 * [How Figma's multiplayer technology works](https://www.figma.com/blog/how-figmas-multiplayer-technology-works/)
 * [Figma's Plug-in System](https://www.figma.com/blog/how-we-built-the-figma-plugin-system/)
 * [Figma's multi-player technology](https://www.figma.com/blog/how-figmas-multiplayer-technology-works/)
+* [NOSQL DATA MODELING TECHNIQUES](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
 
 ## Concepts
 * [Intro to Web Hooks](https://workos.com/blog/building-webhooks-into-your-application-guidelines-and-best-practices?src=hn)
