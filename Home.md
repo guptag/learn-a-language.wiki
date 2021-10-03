@@ -26,9 +26,15 @@
 * [NOSQL DATA MODELING TECHNIQUES](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
 
 ## Concepts
-* [Intro to Web Hooks](https://workos.com/blog/building-webhooks-into-your-application-guidelines-and-best-practices?src=hn)
-* [Cursor based Navigation](https://dev.to/mandiwise/graphql-pagination-primer-offset-vs-cursor-vs-relay-style-pagination-1a60)
-* [Covariance and Contravariance](https://www.stephanboyer.com/post/132/what-are-covariance-and-contravariance)
+* ### General
+  * [Intro to Web Hooks](https://workos.com/blog/building-webhooks-into-your-application-guidelines-and-best-practices?src=hn)
+  * [Cursor based Navigation](https://dev.to/mandiwise/graphql-pagination-primer-offset-vs-cursor-vs-relay-style-pagination-1a60)
+  * [Covariance and Contravariance](https://www.stephanboyer.com/post/132/what-are-covariance-and-contravariance)
+* ### Identity Management
+  * [Modern Auth Fundamentals](https://www.youtube.com/watch?v=fbSVgC8nGz4)
+  * [Auth Fundamentals - Native Client - Part1](https://www.youtube.com/watch?v=OGMDnuDrAcQ)
+  * [Auth Fundamentals - Native Client - Part2](https://www.youtube.com/watch?v=2RE6IhXfmHY)
+  * [Auth Fundamentals - SSO](https://www.youtube.com/watch?v=51B-jSOBF8U)
 
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
