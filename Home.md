@@ -32,10 +32,10 @@
   * [Covariance and Contravariance](https://www.stephanboyer.com/post/132/what-are-covariance-and-contravariance)
 * ### Identity Management
   * [Modern Auth Fundamentals](https://www.youtube.com/watch?v=fbSVgC8nGz4)
+  * [Auth Fundamentals - SSO](https://www.youtube.com/watch?v=51B-jSOBF8U)
   * [Auth Fundamentals - Native Client - Part1](https://www.youtube.com/watch?v=OGMDnuDrAcQ)
   * [Auth Fundamentals - Native Client - Part2](https://www.youtube.com/watch?v=2RE6IhXfmHY)
-  * [Auth Fundamentals - SSO](https://www.youtube.com/watch?v=51B-jSOBF8U)
-
+  * [Auth0 Architecture Scenarios](https://auth0.com/docs/architecture-scenarios)
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
  * [Interfaces belong to Users](http://neugierig.org/software/blog/2019/11/interface-pattern.html)
