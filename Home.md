@@ -44,6 +44,7 @@
 
 ## Interviews
  * https://github.com/h5bp/Front-end-Developer-Interview-Questions
+ * https://malisper.me/an-algorithm-for-passing-programming-interviews/
 
 ## References
 
