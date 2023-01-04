@@ -15,6 +15,7 @@
 * [CS 6120: Advanced Compilers: The Self-Guided Online Course](https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/)
 * [Intro to Database systems](https://www.youtube.com/playlist?list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi)
 * [From scratch tour of Bitcoin](https://karpathy.github.io/2021/06/21/blockchain/)
+* [Learn C++](https://www.learncpp.com/)
 
 ## Architecture
 * [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
