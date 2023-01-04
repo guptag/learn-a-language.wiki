@@ -25,6 +25,7 @@
 * [Figma's multi-player technology](https://www.figma.com/blog/how-figmas-multiplayer-technology-works/)
 * [NOSQL DATA MODELING TECHNIQUES](https://highlyscalable.wordpress.com/2012/03/01/nosql-data-modeling-techniques/)
 * [Redis Explained](https://architecturenotes.co/redis/)
+* [Relational Databases Explained](https://architecturenotes.co/things-you-should-know-about-databases/)
 
 ## Concepts
 * ### General
