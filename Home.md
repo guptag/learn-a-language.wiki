@@ -30,7 +30,7 @@
 * [Using Apache Kafka to process 1 trillion inter-service messages](https://blog.cloudflare.com/using-apache-kafka-to-process-1-trillion-messages/)
 * [ByteGraph: A Graph Database for TikTok](https://www.mydistributed.systems/2023/01/bytegraph-graph-database-for-tiktok.html)
 * [Eventual Consistency and Conflict Resolution - Part 1](https://www.mydistributed.systems/2022/02/eventual-consistency-part-1.html)
-* [Exactly one delivery](https://www.mydistributed.systems/2021/10/exactly-once-delivery.html)
+* [Exactly once delivery](https://www.mydistributed.systems/2021/10/exactly-once-delivery.html)
 
 
 ## Concepts
