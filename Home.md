@@ -16,6 +16,7 @@
 * [Intro to Database systems](https://www.youtube.com/playlist?list=PLSE8ODhjZXjbohkNBWQs_otTrBTrjyohi)
 * [From scratch tour of Bitcoin](https://karpathy.github.io/2021/06/21/blockchain/)
 * [Learn C++](https://www.learncpp.com/)
+* [Elastic Search ingest and analyze data](https://adamfallon.com/databreach/csv/elasticsearch/2022/12/22/elasticsearch-facebook-data-leak.html)
 
 ## Architecture
 * [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
