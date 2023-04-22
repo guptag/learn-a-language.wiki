@@ -19,7 +19,7 @@
 * [Elastic Search ingest and analyze data](https://adamfallon.com/databreach/csv/elasticsearch/2022/12/22/elasticsearch-facebook-data-leak.html)
 
 ## How do I
-* [How do I](https://github.com/codecrafters-io/build-your-own-x#build-your-own-docker)
+* [Build your own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-docker)
 
 ## Architecture
 * [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
