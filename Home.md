@@ -50,8 +50,8 @@
   * [Auth Fundamentals - Native Client - Part2](https://www.youtube.com/watch?v=2RE6IhXfmHY)
   * [Auth0 Architecture Scenarios](https://auth0.com/docs/architecture-scenarios)
   * [All about JWT Tokens](https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html)
-  * OAUTH Flow - https://next-auth.js.org/configuration/providers/oauth#how-to
-  * OAUTH In detail - https://aaronparecki.com/oauth-2-simplified/
+  * [OAUTH Flow](https://next-auth.js.org/configuration/providers/oauth#how-to)
+  * [OAUTH In detail](https://aaronparecki.com/oauth-2-simplified/)
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
  * [Interfaces belong to Users](http://neugierig.org/software/blog/2019/11/interface-pattern.html)
