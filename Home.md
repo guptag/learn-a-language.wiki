@@ -52,6 +52,10 @@
   * [All about JWT Tokens](https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html)
   * [OAUTH Flow](https://next-auth.js.org/configuration/providers/oauth#how-to)
   * [OAUTH In detail](https://aaronparecki.com/oauth-2-simplified/)
+
+## Networking
+ * [You Don't Know Jack about Bandwidth](https://queue.acm.org/detail.cfm?id=3674953)
+
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
  * [Interfaces belong to Users](http://neugierig.org/software/blog/2019/11/interface-pattern.html)
