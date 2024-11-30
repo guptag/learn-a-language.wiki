@@ -20,6 +20,8 @@
 
 ## How do I
 * [Build your own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-docker)
+* [Code Crafters](https://app.codecrafters.io/catalog)
+* [Exercism](https://exercism.org/)
 
 ## Architecture
 * [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
