@@ -54,6 +54,8 @@
   * [All about JWT Tokens](https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html)
   * [OAUTH Flow](https://next-auth.js.org/configuration/providers/oauth#how-to)
   * [OAUTH In detail](https://aaronparecki.com/oauth-2-simplified/)
+* ### Functional Programming
+  * [Best Monads Explanation](https://www.youtube.com/watch?v=C2w45qRc3aU)
 
 ## Networking
  * [You Don't Know Jack about Bandwidth](https://queue.acm.org/detail.cfm?id=3674953)
@@ -67,8 +69,6 @@
  * https://github.com/h5bp/Front-end-Developer-Interview-Questions
  * https://malisper.me/an-algorithm-for-passing-programming-interviews/
 
-## Functional Programming
- * [Best Monads Explanation](https://www.youtube.com/watch?v=C2w45qRc3aU)
 
 ## References
 
