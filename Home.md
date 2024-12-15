@@ -67,6 +67,9 @@
  * https://github.com/h5bp/Front-end-Developer-Interview-Questions
  * https://malisper.me/an-algorithm-for-passing-programming-interviews/
 
+## Functional Programming
+ * [Best Monads Explanation](https://www.youtube.com/watch?v=C2w45qRc3aU)
+
 ## References
 
 ### 2021
