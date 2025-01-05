@@ -64,6 +64,17 @@
  * [Subnet Masks /  CIDR](https://www.youtube.com/watch?v=s_Ntt6eTn94)
  * [DHCP](https://www.youtube.com/watch?v=e6-TaH5bkjo)
  * [Hub, Switch and Router](https://www.youtube.com/watch?v=1z0ULvg_pW8)
+ * [Layer2 vs Layer3 Switches](https://www.youtube.com/watch?v=bdNS0K4Bt8U)
+ * [Default Gateway](https://www.youtube.com/watch?v=pCcJFdYNamc)
+ * [Port Forwarding](https://www.youtube.com/watch?v=2G1ueMDgwxw)
+ * [Network Ports](https://www.youtube.com/watch?v=g2fT-g9PX9o)
+ * [Subnets vs VLANS](https://www.youtube.com/watch?v=6_giEv20En0)
+ * [How Email Works](https://www.youtube.com/watch?v=ELioaGg4WOY)
+ * [Pop3 vs IMAP](https://www.youtube.com/watch?v=SBaARws0hy4)
+ * [Internet Bandwidth Explained](https://www.youtube.com/watch?v=DHa9gxRfAmM)
+ * [CompTIA Network Certification](https://www.youtube.com/watch?v=vrh0epPAC5w)
+ * [RAID](https://www.youtube.com/watch?v=U-OCdTeZLac)
+ * [FTP,SFTP, TFTP](https://www.youtube.com/watch?v=tOj8MSEIbfA)
 
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
