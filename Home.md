@@ -45,6 +45,7 @@
   * [Cursor based Navigation](https://dev.to/mandiwise/graphql-pagination-primer-offset-vs-cursor-vs-relay-style-pagination-1a60)
   * [Covariance and Contravariance](https://www.stephanboyer.com/post/132/what-are-covariance-and-contravariance)
   * [Data Structures for Text Editors](https://cdacamar.github.io/data%20structures/algorithms/benchmarking/text%20editors/c++/editor-data-structures/)
+  * [Design Patterns for MicroServices](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
   * [Visual Algorithms](https://visualgo.net/en)
 * ### Identity Management
   * [Modern Auth Fundamentals](https://www.youtube.com/watch?v=fbSVgC8nGz4)
