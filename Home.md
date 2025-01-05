@@ -66,6 +66,7 @@
  * [Hub, Switch and Router](https://www.youtube.com/watch?v=1z0ULvg_pW8)
  * [Layer2 vs Layer3 Switches](https://www.youtube.com/watch?v=bdNS0K4Bt8U)
  * [Default Gateway](https://www.youtube.com/watch?v=pCcJFdYNamc)
+ * [MAC Address](https://www.youtube.com/watch?v=TIiQiw7fpsU)
  * [Port Forwarding](https://www.youtube.com/watch?v=2G1ueMDgwxw)
  * [Network Ports](https://www.youtube.com/watch?v=g2fT-g9PX9o)
  * [Subnets vs VLANS](https://www.youtube.com/watch?v=6_giEv20En0)
