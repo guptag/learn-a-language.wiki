@@ -62,6 +62,7 @@
 ## Networking
  * [You Don't Know Jack about Bandwidth](https://queue.acm.org/detail.cfm?id=3674953)
  * [Subnet Masks /  CIDR](https://www.youtube.com/watch?v=s_Ntt6eTn94)
+ * [DHCP](https://www.youtube.com/watch?v=e6-TaH5bkjo)
 
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
