@@ -17,6 +17,8 @@
 * [From scratch tour of Bitcoin](https://karpathy.github.io/2021/06/21/blockchain/)
 * [Learn C++](https://www.learncpp.com/)
 * [Elastic Search ingest and analyze data](https://adamfallon.com/databreach/csv/elasticsearch/2022/12/22/elasticsearch-facebook-data-leak.html)
+* [Build Database in C](https://cstack.github.io/db_tutorial/)
+* [Write Hashtable in C](https://github.com/jamesroutley/write-a-hash-table?tab=readme-ov-file)
 
 ## How do I
 * [Build your own X](https://github.com/codecrafters-io/build-your-own-x#build-your-own-docker)
@@ -76,6 +78,9 @@
  * [CompTIA Network Certification](https://www.youtube.com/watch?v=vrh0epPAC5w)
  * [RAID](https://www.youtube.com/watch?v=U-OCdTeZLac)
  * [FTP,SFTP, TFTP](https://www.youtube.com/watch?v=tOj8MSEIbfA)
+
+## AI
+ * [Transformers](https://goyalpramod.github.io/blogs/Transformers_laid_out/)
 
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
