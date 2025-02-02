@@ -80,6 +80,7 @@
  * [CompTIA Network Certification](https://www.youtube.com/watch?v=vrh0epPAC5w)
  * [RAID](https://www.youtube.com/watch?v=U-OCdTeZLac)
  * [FTP,SFTP, TFTP](https://www.youtube.com/watch?v=tOj8MSEIbfA)
+ * [How Container Networking works](https://x.com/iximiuz/status/1877691553897959728)
 
 ## AI
  * [Transformers](https://goyalpramod.github.io/blogs/Transformers_laid_out/)
