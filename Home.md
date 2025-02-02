@@ -60,6 +60,8 @@
   * [OAUTH In detail](https://aaronparecki.com/oauth-2-simplified/)
 * ### Functional Programming
   * [Best Monads Explanation](https://www.youtube.com/watch?v=C2w45qRc3aU)
+* ### Distributed Systems
+  * [Design Patterns of Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
 
 ## Networking
  * [You Don't Know Jack about Bandwidth](https://queue.acm.org/detail.cfm?id=3674953)
