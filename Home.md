@@ -64,6 +64,11 @@
   * [Best Monads Explanation](https://www.youtube.com/watch?v=C2w45qRc3aU)
 * ### Distributed Systems
   * [Design Patterns of Distributed systems](https://www.freecodecamp.org/news/design-patterns-for-distributed-systems/)
+  * [Deepseek's distributed file system](https://maknee.github.io/blog/2025/3FS-Performance-Journal-1/)
+* ### [Programming]
+  * [Functors, Applicatives, Monads](https://www.thecoder.cafe/p/functors-applicatives-monads)  
+* ### [System Designs]
+  * [Building a firecracker based course learning platform](https://iximiuz.com/en/posts/iximiuz-labs-story/)
 
 ## Networking
  * [You Don't Know Jack about Bandwidth](https://queue.acm.org/detail.cfm?id=3674953)
