@@ -29,7 +29,7 @@
 * [Facebook's Infrastructure Architecture & Overview](https://cacm.acm.org/research/metas-hyperscale-infrastructure-overview-and-insights/)
 * [Netflix Architecture](https://substack.com/home/post/p-155906647)
 * [Facebook's Memcache](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
-* [Facebook's TAO](https://engineering.fb.com/2013/06/25/core-data/tao-the-power-of-the-graph/) ([Paper](https://www.usenix.org/conference/atc13/technical-sessions/presentation/bronson))
+* [Facebook's TAO](https://research.facebook.com/file/571338140560553/tao-facebook-s-distributed-data-store-for-the-social-graph.pdf) ([Paper](https://www.usenix.org/conference/atc13/technical-sessions/presentation/bronson))
 * [A/B testing - Control/Test Groups](https://engineering.fb.com/2021/02/09/developer-tools/minesweeper/)
 * [How Figma's multiplayer technology works](https://www.figma.com/blog/how-figmas-multiplayer-technology-works/)
 * [Figma's Plug-in System](https://www.figma.com/blog/how-we-built-the-figma-plugin-system/)
