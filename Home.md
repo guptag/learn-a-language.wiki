@@ -91,6 +91,8 @@
 
 ## AI
  * [Transformers](https://goyalpramod.github.io/blogs/Transformers_laid_out/)
+ * [How to build an LLM](https://ampcode.com/how-to-build-an-agent)
+ * [Building Cursor with Cursor](https://github.com/The-Pocket/PocketFlow-Tutorial-Cursor/blob/main/blog.md) 
 
 ## Frontend
  * [Typescript at Google](http://neugierig.org/software/blog/2018/09/typescript-at-google.html)
